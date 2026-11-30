@@ -1,12 +1,16 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026wyng,2026-11-23 11:44:28,0.54,OGS,None,35.51116667,-97.8855,7.21,0.495,0.495,0.7,None,Oklahoma,El Reno,Reviewed
-2,ogs2026wzbb,2026-11-23 18:43:22,1.3,OGS,None,36.25816667,-95.84466667,0,0.7071,0.7071,0.6,None,Oklahoma,Owasso,Reviewed
-3,ogs2026wzdw,2026-11-23 20:08:32,1.16,OGS,None,34.3695,-96.8705,0,0.495,0.495,0.6,None,Oklahoma,Mill Creek,Reviewed
-4,ogs2026wzeg,2026-11-23 20:20:33,1.64,OGS,None,34.93616667,-97.23916667,2,0.2121,0.2121,0.8,None,Oklahoma,Rosedale,Reviewed
-5,ogs2026wzfh,2026-11-23 20:52:01,1.59,OGS,None,35.903,-95.17983333,0,0.5657,0.5657,0.5,None,Oklahoma,Hulbert,Reviewed
-6,ogs2026wzfn,2026-11-23 20:59:05,1.46,OGS,None,34.48566667,-96.85383333,0.71,0.2828,0.2828,0.4,None,Oklahoma,Hickory,Reviewed
-7,ogs2026xagp,2026-11-24 10:39:45,0.95,OGS,None,35.49933333,-97.885,5.69,0.495,0.495,1.1,None,Oklahoma,El Reno,Reviewed
+1,ogs2026wzbb,2026-11-23 18:43:22,1.3,OGS,None,36.25816667,-95.84466667,0,0.7071,0.7071,0.6,None,Oklahoma,Owasso,Reviewed
+2,ogs2026wzdw,2026-11-23 20:08:32,1.16,OGS,None,34.3695,-96.8705,0,0.495,0.495,0.6,None,Oklahoma,Mill Creek,Reviewed
+3,ogs2026wzeg,2026-11-23 20:20:33,1.64,OGS,None,34.93616667,-97.23916667,2,0.2121,0.2121,0.8,None,Oklahoma,Rosedale,Reviewed
+4,ogs2026wzfh,2026-11-23 20:52:01,1.59,OGS,None,35.903,-95.17983333,0,0.5657,0.5657,0.5,None,Oklahoma,Hulbert,Reviewed
+5,ogs2026wzfn,2026-11-23 20:59:05,1.46,OGS,None,34.48566667,-96.85383333,0.71,0.2828,0.2828,0.4,None,Oklahoma,Hickory,Reviewed
+6,ogs2026xagp,2026-11-24 10:39:45,0.95,OGS,None,35.49933333,-97.885,5.69,0.495,0.495,1.1,None,Oklahoma,El Reno,Reviewed
+7,ogs2026xbnw,2026-11-25 03:27:31,1.11,OGS,None,36.01783333,-97.92266667,5.75,0.1414,0.1414,0.3,None,Oklahoma,Dover,Reviewed
 8,ogs2026xcph,2026-11-25 17:19:00,1.46,OGS,None,34.51016667,-97.2675,0,0.5657,0.5657,0.7,None,Oklahoma,Katie,Reviewed
 9,ogs2026xcsd,2026-11-25 18:45:20,1.21,OGS,None,34.37133333,-96.85,0,0.6364,0.6364,0.7,None,Oklahoma,Mill Creek,Reviewed
-10,ogs2026xdaa,2026-11-25 22:44:49,2.24,OGS,None,36.02127838,-97.93084717,2.234307289,2.2768,1.8395,2.7258,None,Oklahoma,Dover,Automatic
-11,ogs2026xdag,2026-11-25 22:52:05,2.47,OGS,None,36.03071976,-97.91630554,3.105467081,1.2632,1.1045,1.5971,None,Oklahoma,Dover,Automatic
+10,ogs2026xdaa,2026-11-25 22:44:49,1.87,OGS,None,36.01766667,-97.91866667,6,0.0707,0.0707,0.2,None,Oklahoma,Dover,Reviewed
+11,ogs2026xdag,2026-11-25 22:52:05,2.11,OGS,None,36.01916667,-97.9185,6.03,0.0707,0.0707,0.2,None,Oklahoma,Dover,Reviewed
+12,ogs2026xdam,2026-11-25 22:57:58,1.19,OGS,None,36.01883333,-97.92083333,6.26,0.0707,0.0707,0.2,None,Oklahoma,Dover,Reviewed
+13,ogs2026xdbr,2026-11-25 23:34:19,0.82,OGS,None,36.01816667,-97.91333333,5.58,0.2828,0.2828,0.7,None,Oklahoma,Dover,Reviewed
+14,ogs2026xgti,2026-11-27 23:54:36,0.99,OGS,None,36.41616667,-96.87233333,6.3,0.2121,0.2121,0.3,None,Oklahoma,Pawnee,Reviewed
+15,ogs2026xjic,2026-11-29 09:38:21,1.43,OGS,None,36.80966667,-97.629,5,0.3536,0.3536,0.9,None,Oklahoma,Medford,Reviewed
