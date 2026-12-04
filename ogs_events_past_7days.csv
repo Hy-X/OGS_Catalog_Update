@@ -14,3 +14,4 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 13,ogs2026xoiq,2026-12-02 03:35:58,0.53,OGS,None,35.7995,-96.6595,6.43,0.2828,0.2828,0.7,None,Oklahoma,Stroud,Reviewed
 14,ogs2026xosh,2026-12-02 08:27:38,0.73,OGS,None,35.07383333,-97.7065,6.98,0.2828,0.2828,0.6,None,Oklahoma,Dibble,Reviewed
 15,ogs2026xprf,2026-12-02 21:04:01,1.49,OGS,None,36.204,-95.84983333,0,0.495,0.495,0.5,None,Oklahoma,Owasso,Reviewed
+16,ogs2026xskf,2026-12-04 08:55:20,2.01,OGS,None,35.0730896,-97.686409,3.258457899,2.2466,1.9657,2.5632,None,Oklahoma,Dibble,Automatic
