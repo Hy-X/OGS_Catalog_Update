@@ -1,17 +1,21 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026xgti,2026-11-27 23:54:36,0.99,OGS,None,36.41616667,-96.87233333,6.3,0.2121,0.2121,0.3,None,Oklahoma,Pawnee,Reviewed
-2,ogs2026xiee,2026-11-28 18:31:38,1.26,OGS,None,35.485,-97.91166667,7.7,0.3536,0.3536,0.5,None,Oklahoma,El Reno,Reviewed
-3,ogs2026xjic,2026-11-29 09:38:21,1.43,OGS,None,36.80966667,-97.629,5,0.3536,0.3536,0.9,None,Oklahoma,Medford,Reviewed
-4,ogs2026xkpu,2026-11-30 02:40:05,1.35,OGS,None,35.488,-97.89883333,5.38,0.495,0.495,1.0,None,Oklahoma,El Reno,Reviewed
-5,ogs2026xmeg,2026-11-30 23:05:44,1.28,OGS,None,36.02416667,-96.5275,0,0.2121,0.2121,0.3,None,Oklahoma,Drumright,Reviewed
-6,ogs2026xmum,2026-12-01 07:17:45,1.5,OGS,None,33.9785,-96.447,9.19,0.495,0.495,1.4,None,Oklahoma,Calera,Reviewed
-7,ogs2026xniz,2026-12-01 14:37:39,1.04,OGS,None,35.07233333,-97.70866667,7.62,0.2828,0.2828,0.4,None,Oklahoma,Dibble,Reviewed
-8,ogs2026xnjm,2026-12-01 14:52:24,1.01,OGS,None,35.07,-97.705,7.92,0.3536,0.3536,0.6,None,Oklahoma,Dibble,Reviewed
-9,ogs2026xnrz,2026-12-01 19:10:06,1.21,OGS,None,34.36766667,-96.775,0,1.2728,1.2728,1.5,None,Oklahoma,Mill Creek,Reviewed
-10,ogs2026xnvg,2026-12-01 20:49:37,1.44,OGS,None,34.375,-96.79533333,0,0.7778,0.7778,1.0,None,Oklahoma,Mill Creek,Reviewed
-11,ogs2026xnyj,2026-12-01 22:24:32,1.18,OGS,None,35.58883333,-95.09066667,0,0.2828,0.2828,0.4,None,Oklahoma,Notiechtown,Reviewed
-12,ogs2026xoha,2026-12-02 02:46:44,0.7,OGS,None,35.071,-97.70133333,7.86,0.4243,0.4243,0.9,None,Oklahoma,Dibble,Reviewed
-13,ogs2026xoiq,2026-12-02 03:35:58,0.53,OGS,None,35.7995,-96.6595,6.43,0.2828,0.2828,0.7,None,Oklahoma,Stroud,Reviewed
-14,ogs2026xosh,2026-12-02 08:27:38,0.73,OGS,None,35.07383333,-97.7065,6.98,0.2828,0.2828,0.6,None,Oklahoma,Dibble,Reviewed
-15,ogs2026xprf,2026-12-02 21:04:01,1.49,OGS,None,36.204,-95.84983333,0,0.495,0.495,0.5,None,Oklahoma,Owasso,Reviewed
-16,ogs2026xskf,2026-12-04 08:55:20,2.01,OGS,None,35.0730896,-97.686409,3.258457899,2.2466,1.9657,2.5632,None,Oklahoma,Dibble,Automatic
+1,ogs2026xiee,2026-11-28 18:31:38,1.26,OGS,None,35.485,-97.91166667,7.7,0.3536,0.3536,0.5,None,Oklahoma,El Reno,Reviewed
+2,ogs2026xjic,2026-11-29 09:38:21,1.43,OGS,None,36.80966667,-97.629,5,0.3536,0.3536,0.9,None,Oklahoma,Medford,Reviewed
+3,ogs2026xkpu,2026-11-30 02:40:05,1.35,OGS,None,35.488,-97.89883333,5.38,0.495,0.495,1.0,None,Oklahoma,El Reno,Reviewed
+4,ogs2026xmeg,2026-11-30 23:05:44,1.28,OGS,None,36.02416667,-96.5275,0,0.2121,0.2121,0.3,None,Oklahoma,Drumright,Reviewed
+5,ogs2026xmum,2026-12-01 07:17:45,1.5,OGS,None,33.9785,-96.447,9.19,0.495,0.495,1.4,None,Oklahoma,Calera,Reviewed
+6,ogs2026xniz,2026-12-01 14:37:39,1.04,OGS,None,35.07233333,-97.70866667,7.62,0.2828,0.2828,0.4,None,Oklahoma,Dibble,Reviewed
+7,ogs2026xnjm,2026-12-01 14:52:24,1.01,OGS,None,35.07,-97.705,7.92,0.3536,0.3536,0.6,None,Oklahoma,Dibble,Reviewed
+8,ogs2026xnrz,2026-12-01 19:10:06,1.21,OGS,None,34.36766667,-96.775,0,1.2728,1.2728,1.5,None,Oklahoma,Mill Creek,Reviewed
+9,ogs2026xnvg,2026-12-01 20:49:37,1.44,OGS,None,34.375,-96.79533333,0,0.7778,0.7778,1.0,None,Oklahoma,Mill Creek,Reviewed
+10,ogs2026xnyj,2026-12-01 22:24:32,1.18,OGS,None,35.58883333,-95.09066667,0,0.2828,0.2828,0.4,None,Oklahoma,Notiechtown,Reviewed
+11,ogs2026xoha,2026-12-02 02:46:44,0.7,OGS,None,35.071,-97.70133333,7.86,0.4243,0.4243,0.9,None,Oklahoma,Dibble,Reviewed
+12,ogs2026xoiq,2026-12-02 03:35:58,0.53,OGS,None,35.7995,-96.6595,6.43,0.2828,0.2828,0.7,None,Oklahoma,Stroud,Reviewed
+13,ogs2026xosh,2026-12-02 08:27:38,0.73,OGS,None,35.07383333,-97.7065,6.98,0.2828,0.2828,0.6,None,Oklahoma,Dibble,Reviewed
+14,ogs2026xprf,2026-12-02 21:04:01,1.49,OGS,None,36.204,-95.84983333,0,0.495,0.495,0.5,None,Oklahoma,Owasso,Reviewed
+15,ogs2026xrzy,2026-12-04 03:44:10,1.24,OGS,None,35.3545,-95.99433333,10.21,0.2121,0.2121,1.1,None,Oklahoma,Salem,Reviewed
+16,ogs2026xskf,2026-12-04 08:55:20,1.35,OGS,None,35.071,-97.69866667,7.85,0.2828,0.2828,0.5,None,Oklahoma,Dibble,Reviewed
+17,ogs2026xtdk,2026-12-04 18:38:24,1.51,OGS,None,35.6135,-98.04983333,6.33,0.2121,0.2121,0.4,None,Oklahoma,Calumet,Reviewed
+18,ogs2026xtlb,2026-12-04 22:29:43,1.59,OGS,None,35.62247086,-98.05828094,6.502059937,2.5873,2.7227,3.1818,None,Oklahoma,Calumet,Automatic
+19,ogs2026xtot,2026-12-05 00:21:58,1.8,OGS,None,35.61856461,-98.05609131,3.41536212,2.6325,2.1008,2.5628,None,Oklahoma,Calumet,Automatic
+20,ogs2026xtoy,2026-12-05 00:27:16,2.61,OGS,None,35.61688614,-98.04213715,0.7336326838,0.9819,1.1419,1.3829,None,Oklahoma,Calumet,Automatic
