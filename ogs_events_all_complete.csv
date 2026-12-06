@@ -69435,3 +69435,5 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69434,ogs2026xtqe,2026-12-05 01:05:45,1.6,OGS,None,35.61423111,-98.04808044,2.57973361,1.9169,2.0492,2.242,None,Oklahoma,Calumet,Automatic
 69435,ogs2026xtwk,2026-12-05 04:17:09,2.25,OGS,None,35.61500549,-98.04427338,4.623447418,1.4284,1.3226,1.3981,None,Oklahoma,Calumet,Automatic
 69436,ogs2026xuey,2026-12-05 08:32:25,2.18,OGS,None,35.61891174,-98.03762054,3.746927977,1.4774,1.3553,1.7067,None,Oklahoma,Calumet,Automatic
+69437,ogs2026xvwa,2026-12-06 06:18:05,1.93,OGS,None,35.63883972,-98.04214478,5,2.4254,2.3217,0.0,None,Oklahoma,Calumet,Automatic
+69438,ogs2026xvwr,2026-12-06 06:38:31,2.15,OGS,None,35.62401962,-98.04969788,5,1.7047,1.6312,0.0,None,Oklahoma,Calumet,Automatic
