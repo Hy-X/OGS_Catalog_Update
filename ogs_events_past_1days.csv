@@ -1,1 +1,2 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
+1,ogs2026xyxl,2026-12-07 22:25:30,2.05,OGS,None,36.19342041,-95.84757996,3.805011749,2.3289,2.3314,2.8115,None,Oklahoma,Owasso,Automatic
