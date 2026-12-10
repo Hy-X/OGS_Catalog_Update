@@ -69481,3 +69481,6 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69480,ogs2026xzlb,2026-12-08 05:18:31,1.16,OGS,None,36.3625,-98.30383333,7.98,0.3536,0.3536,0.9,None,Oklahoma,Ringwood,Reviewed
 69481,ogs2026xzsu,2026-12-08 09:12:48,1.24,OGS,None,35.5775,-96.71316667,9.25,0.0707,0.0707,0.3,None,Oklahoma,Sparks,Reviewed
 69482,ogs2026yavb,2026-12-08 23:30:16,1.63,OGS,None,34.49816667,-97.21583333,0,0.5657,0.5657,0.7,None,Oklahoma,Davis,Reviewed
+69483,ogs2026ybfy,2026-12-09 05:00:24,1.13,OGS,None,36.708,-97.64616667,5,0.4243,0.4243,1.2,None,Oklahoma,Lamont,Reviewed
+69484,ogs2026ybvi,2026-12-09 12:46:19,1.24,OGS,None,36.4645,-98.76083333,7.97,0.2121,0.2121,0.2,None,Oklahoma,Waynoka,Reviewed
+69485,ogs2026ycqo,2026-12-09 23:30:00,0.77,OGS,None,35.79616667,-96.652,7.61,0.2828,0.2828,0.7,None,Oklahoma,Stroud,Reviewed
