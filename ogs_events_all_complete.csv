@@ -69484,3 +69484,6 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69483,ogs2026ybfy,2026-12-09 05:00:24,1.13,OGS,None,36.708,-97.64616667,5,0.4243,0.4243,1.2,None,Oklahoma,Lamont,Reviewed
 69484,ogs2026ybvi,2026-12-09 12:46:19,1.24,OGS,None,36.4645,-98.76083333,7.97,0.2121,0.2121,0.2,None,Oklahoma,Waynoka,Reviewed
 69485,ogs2026ycqo,2026-12-09 23:30:00,0.77,OGS,None,35.79616667,-96.652,7.61,0.2828,0.2828,0.7,None,Oklahoma,Stroud,Reviewed
+69486,ogs2026ydcn,2026-12-10 05:32:38,1.1,OGS,None,34.76266667,-97.5615,6.09,0.3536,0.3536,0.5,None,Oklahoma,Erin Springs,Reviewed
+69487,ogs2026yegw,2026-12-10 20:51:57,1.32,OGS,None,34.36716667,-96.97566667,0,0.4243,0.4243,0.5,None,Oklahoma,Dougherty,Reviewed
+69488,ogs2026yeju,2026-12-10 22:20:41,1.26,OGS,None,34.44366667,-96.83466667,0,0.4243,0.4243,0.5,None,Oklahoma,Mill Creek,Reviewed
