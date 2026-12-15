@@ -69487,3 +69487,4 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69486,ogs2026ydcn,2026-12-10 05:32:38,1.1,OGS,None,34.76266667,-97.5615,6.09,0.3536,0.3536,0.5,None,Oklahoma,Erin Springs,Reviewed
 69487,ogs2026yegw,2026-12-10 20:51:57,1.32,OGS,None,34.36716667,-96.97566667,0,0.4243,0.4243,0.5,None,Oklahoma,Dougherty,Reviewed
 69488,ogs2026yeju,2026-12-10 22:20:41,1.26,OGS,None,34.44366667,-96.83466667,0,0.4243,0.4243,0.5,None,Oklahoma,Mill Creek,Reviewed
+69489,ogs2026yhyp,2026-12-12 21:14:41,1.1,OGS,None,35.97433333,-97.857,6.77,0.1414,0.1414,0.4,None,Oklahoma,Dover,Reviewed
