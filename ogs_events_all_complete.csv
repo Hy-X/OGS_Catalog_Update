@@ -69488,3 +69488,9 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69487,ogs2026yegw,2026-12-10 20:51:57,1.32,OGS,None,34.36716667,-96.97566667,0,0.4243,0.4243,0.5,None,Oklahoma,Dougherty,Reviewed
 69488,ogs2026yeju,2026-12-10 22:20:41,1.26,OGS,None,34.44366667,-96.83466667,0,0.4243,0.4243,0.5,None,Oklahoma,Mill Creek,Reviewed
 69489,ogs2026yhyp,2026-12-12 21:14:41,1.1,OGS,None,35.97433333,-97.857,6.77,0.1414,0.1414,0.4,None,Oklahoma,Dover,Reviewed
+69490,ogs2026ykrv,2026-12-14 09:13:20,0.78,OGS,None,35.0905,-96.491,25.63,0.2828,0.2828,0.7,None,Oklahoma,Wewoka,Reviewed
+69491,ogs2026ylmf,2026-12-14 19:31:03,1.3,OGS,None,36.25116667,-95.7985,0,0.5657,0.5657,0.6,None,Oklahoma,Owasso,Reviewed
+69492,ogs2026ylms,2026-12-14 19:47:07,1.27,OGS,None,34.359,-96.83616667,0,0.6364,0.6364,0.7,None,Oklahoma,Mill Creek,Reviewed
+69493,ogs2026ylre,2026-12-14 22:02:30,1.68,OGS,None,34.283,-96.37983333,0,0.6364,0.6364,0.7,None,Oklahoma,Wapanucka,Reviewed
+69494,ogs2026ymzs,2026-12-15 15:28:36,1.42,OGS,None,35.537,-96.754,5.9,0.1414,0.1414,0.2,None,Oklahoma,Prague,Reviewed
+69495,ogs2026ynlm,2026-12-15 21:26:29,2.32,OGS,None,35.62433333,-98.02866667,5.92,0.0707,0.0707,0.1,None,Oklahoma,Calumet,Reviewed
