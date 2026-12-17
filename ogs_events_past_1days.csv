@@ -1,1 +1,2 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
+1,ogs2026yqvx,2026-12-17 18:06:24,1.25,OGS,None,36.68916667,-96.695,0,0.3536,0.3536,0.4,None,Oklahoma,Burbank,Reviewed
