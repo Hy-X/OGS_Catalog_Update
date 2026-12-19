@@ -69503,3 +69503,4 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69502,ogs2026yqya,2026-12-17 19:10:05,1.44,OGS,None,35.06533333,-97.68816667,6.67,0.1414,0.1414,0.7,None,Oklahoma,Dibble,Reviewed
 69503,ogs2026yrcq,2026-12-17 21:29:58,1.25,OGS,None,34.36366667,-96.83316667,0,0.7071,0.7071,0.9,None,Oklahoma,Mill Creek,Reviewed
 69504,ogs2026yrdk,2026-12-17 21:53:05,1.38,OGS,None,34.36833333,-96.83966667,0,0.5657,0.5657,0.6,None,Oklahoma,Mill Creek,Reviewed
+69505,ogs2026yujx,2026-12-19 16:34:56,1.69,OGS,None,35.09781265,-97.36273193,12.01450443,2.9197,2.4837,6.5813,None,Oklahoma,Slaughterville,Automatic
