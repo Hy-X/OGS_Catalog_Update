@@ -1,1 +1,2 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
+1,ogs2026zatp,2026-12-23 04:18:14,1.88,OGS,None,35.51813889,-98.09727478,4.735993862,2.7932,2.4974,2.2144,None,Oklahoma,Calumet,Automatic

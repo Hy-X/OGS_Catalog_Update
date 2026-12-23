@@ -69510,3 +69510,4 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69509,ogs2026yvtf,2026-12-20 10:25:53,0.79,OGS,None,34.18183333,-96.64766667,5,0.9899,0.9899,1.5,None,Oklahoma,Tishomingo,Reviewed
 69510,ogs2026yyix,2026-12-21 20:37:37,1.13,OGS,None,36.00866667,-96.523,3.77,0.495,0.495,1.4,None,Oklahoma,Drumright,Reviewed
 69511,ogs2026yymb,2026-12-21 22:13:27,1.25,OGS,None,35.53883333,-96.74583333,6.68,0.1414,0.1414,0.2,None,Oklahoma,Prague,Reviewed
+69512,ogs2026zatp,2026-12-23 04:18:14,1.88,OGS,None,35.51813889,-98.09727478,4.735993862,2.7932,2.4974,2.2144,None,Oklahoma,Calumet,Automatic
