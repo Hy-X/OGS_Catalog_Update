@@ -1,2 +1,1 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026zext,2026-12-25 10:56:26,2.19,OGS,None,36.91417694,-98.33577728,2.41932869,3.1901,1.6844,2.7811,None,Oklahoma,Byron,Automatic
