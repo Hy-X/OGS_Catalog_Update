@@ -1,2 +1,2 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026zlll,2026-12-29 00:40:19,2.28,OGS,None,34.3051796,-97.54958344,4.520841122,1.9826,2.4849,2.5296,None,Oklahoma,Healdton,Automatic
+1,ogs2026zlll,2026-12-29 00:40:20,1.9,OGS,None,34.3305,-97.532,5.22,0.495,0.495,0.8,None,Oklahoma,Healdton,Reviewed
