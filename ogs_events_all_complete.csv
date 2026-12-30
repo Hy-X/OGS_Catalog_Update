@@ -69513,3 +69513,4 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 69512,ogs2026zatp,2026-12-23 04:18:14,1.88,OGS,None,35.51813889,-98.09727478,4.735993862,2.7932,2.4974,2.2144,None,Oklahoma,Calumet,Automatic
 69513,ogs2026zext,2026-12-25 10:56:26,2.19,OGS,None,36.91417694,-98.33577728,2.41932869,3.1901,1.6844,2.7811,None,Oklahoma,Byron,Automatic
 69514,ogs2026zlll,2026-12-29 00:40:20,1.9,OGS,None,34.3305,-97.532,5.22,0.495,0.495,0.8,None,Oklahoma,Healdton,Reviewed
+69515,ogs2026znpb,2026-12-30 04:46:50,1.97,OGS,None,35.12422943,-98.07844543,1.72670424,2.6355,2.4793,3.0516,None,Oklahoma,Verden,Automatic
