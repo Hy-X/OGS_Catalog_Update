@@ -1,4 +1,3 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026zatp,2026-12-23 04:18:14,1.88,OGS,None,35.51813889,-98.09727478,4.735993862,2.7932,2.4974,2.2144,None,Oklahoma,Calumet,Automatic
-2,ogs2026zext,2026-12-25 10:56:26,2.19,OGS,None,36.91417694,-98.33577728,2.41932869,3.1901,1.6844,2.7811,None,Oklahoma,Byron,Automatic
-3,ogs2026zlll,2026-12-29 00:40:20,1.9,OGS,None,34.3305,-97.532,5.22,0.495,0.495,0.8,None,Oklahoma,Healdton,Reviewed
+1,ogs2026zext,2026-12-25 10:56:26,2.19,OGS,None,36.91417694,-98.33577728,2.41932869,3.1901,1.6844,2.7811,None,Oklahoma,Byron,Automatic
+2,ogs2026zlll,2026-12-29 00:40:20,1.9,OGS,None,34.3305,-97.532,5.22,0.495,0.495,0.8,None,Oklahoma,Healdton,Reviewed
