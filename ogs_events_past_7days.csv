@@ -3,3 +3,5 @@ objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitu
 2,ogs2026zlll,2026-12-29 00:40:20,1.9,OGS,None,34.3305,-97.532,5.22,0.495,0.495,0.8,None,Oklahoma,Healdton,Reviewed
 3,ogs2026znpb,2026-12-30 04:46:50,1.97,OGS,None,35.12422943,-98.07844543,1.72670424,2.6355,2.4793,3.0516,None,Oklahoma,Verden,Automatic
 4,ogs2026zogj,2026-12-30 13:34:47,1.56,OGS,None,35.12283333,-98.02733333,10.27,0.2828,0.2828,0.8,None,Oklahoma,Verden,Reviewed
+5,ogs2026zpvq,2026-12-31 10:22:19,2.22,OGS,None,35.9895134,-97.95336914,4.544404507,3.699,2.2639,3.3767,None,Oklahoma,Dover,Automatic
+6,ogs2026zpzs,2026-12-31 12:25:54,2.13,OGS,None,36.01052856,-97.95243073,2.438512564,3.2914,2.1786,3.3385,None,Oklahoma,Dover,Automatic
