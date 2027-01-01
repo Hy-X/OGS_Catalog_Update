@@ -1,3 +1,1 @@
 objectid,event_id,origintime,magnitude,magnitude_source,max_mmi,latitude,longitude,depth_km,err_lat,err_lon,err_depth,err_origintime,state,county,status
-1,ogs2026zpvq,2026-12-31 10:22:19,2.22,OGS,None,35.9895134,-97.95336914,4.544404507,3.699,2.2639,3.3767,None,Oklahoma,Dover,Automatic
-2,ogs2026zpzs,2026-12-31 12:25:54,2.13,OGS,None,36.01052856,-97.95243073,2.438512564,3.2914,2.1786,3.3385,None,Oklahoma,Dover,Automatic
